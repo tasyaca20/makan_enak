@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=2.0" />
+    <title>Sintak Day 3</title>
+    <!-- bootstrap css start -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        font-family:
+          "Inter",
+          system-ui,
+          -apple-system,
+          sans-serif;
+      }
+      .navbar {
+        backdrop-filter: blur(10px);
+        background-color: rgba(255, 255, 255, 0.8) !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      .card {
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        overflow: hidden;
+      }
+      .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12) !important;
+        border-color: rgba(255, 255, 255, 0.8);
+      }
+      .card-img-wrapper {
+        overflow: hidden;
+      }
+      .card-img-top {
+        height: 220px;
+        object-fit: cover;
+        transition: transform 0.6s ease;
+      }
+      .card:hover .card-img-top {
+        transform: scale(1.1);
+      }
+      .carousel-item img {
+        height: 450px;
+        object-fit: cover;
+        border-radius: 15px;
+      }
+      .carousel {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+      .input-section {
+        background: rgba(255, 255, 255, 0.5);
+        padding: 2rem;
+        border-radius: 15px;
+        backdrop-filter: blur(5px);
+      }
+      .logo {
+        max-width: 300px;
+        margin: 1rem auto;
+        display: block;
+        border-radius: 10px;
+      }
+    </style>
+
+    <!-- bootstrap css end -->
+  </head>
+  <body>
+    <div class="container">
+      <!-- Navbar Start -->
+      <nav
+        class="navbar navbar-expand-lg sticky-top rounded-pill mt-3 px-3 shadow-sm"
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand fw-bold text-primary" href="#">Sintak3</a>
+          <button
+            class="navbar-toggler border-0"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMain"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- Navbar end -->
+
+      <!-- Card Start -->
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <div class="card my-5 shadow-sm">
+            <div class="card-img-wrapper">
+              <img src="Assets/Images/kantin.jpg" class="card-img-top" alt="Main Image" style="height: 300px; object-fit: cover;" />
+            </div>
+            <div class="card-body text-center p-5">
+              <h3 class="card-title fw-bold mb-3">Delicious Selection</h3>
+              <p class="card-text text-muted mb-4">
+                Explore our curated selection of fresh and delicious meals,
+                prepared daily with love and the best ingredients available.
+              </p>
+              <p class="card-text mb-4">
+                <span class="badge bg-success bg-opacity-10 text-success px-4 py-2 rounded-pill">Ready to serve you</span>
+              </p>
+              <button class="btn btn-primary btn-lg rounded-pill px-5 shadow-sm order-btn" data-item="Delicious Selection">
+                Order Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card End -->
+
+      <!-- Carousel Start -->
+      <div id="carouselExampleCaptions" class="carousel slide mt-5 mb-5">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="Assets/Images/Carousel/makanan2.jpeg"
+              class="d-block w-100"
+              alt="Slide 1"
+            />
+            <div
+              class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded"
+            >
+              <h5>Special Dish One</h5>
+              <p>Experience the finest flavors in a modern setting.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="Assets/Images/Carousel/makanan1.jpeg"
+              class="d-block w-100"
+              alt="Slide 2"
+            />
+            <div
+              class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded"
+            >
+              <h5>Local Favorites</h5>
+              <p>Authentic taste prepared with fresh ingredients.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="Assets/Images/Carousel/makanan3.jpeg"
+              class="d-block w-100"
+              alt="Slide 3"
+            />
+            <div
+              class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded"
+            >
+              <h5>Sweet Delights</h5>
+              <p>Perfect endings to a wonderful meal.</p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      <!-- Carousel End -->
+
+      <!-- input group start -->
+      <div class="input-section mb-5 shadow-sm">
+        <h4 class="mb-4 fw-bold text-center">Registration Form</h4>
+
+        <form id="registrationForm" class="row g-3">
+          <div class="col-md-6">
+            <div class="input-group">
+              <span class="input-group-text bg-white border-end-0">@</span>
+              <input
+                type="text"
+                id="usernameInput"
+                class="form-control border-start-0"
+                placeholder="Username"
+              />
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="input-group">
+              <input
+                type="text"
+                id="emailInput"
+                class="form-control border-end-0"
+                placeholder="Email"
+              />
+              <span class="input-group-text bg-white border-start-0"
+                >@gmail.com</span
+              >
+            </div>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label text-muted small">Nomor Telepon</label>
+            <div class="input-group">
+              <span class="input-group-text bg-white">+62</span>
+              <input
+                type="tel"
+                id="phoneInput"
+                class="form-control"
+                placeholder="8"
+              />
+            </div>
+          </div>
+
+          <div class="col-md-12">
+            <label class="form-label text-muted small">Password Akun</label>
+            <div class="input-group">
+              <span class="input-group-text bg-white">Password</span>
+              <input
+                type="password"
+                id="passwordInput"
+                class="form-control"
+                placeholder="Masukkan password Anda"
+              />
+              <button class="btn btn-outline-secondary" type="button" id="togglePassword">Show</button>
+            </div>
+          </div>
+
+          <div class="col-12 text-center mt-4">
+            <button type="submit" class="btn btn-primary px-5 rounded-pill shadow">
+              Simpan
+
+            </button>
+          </div>
+        </form>
+      </div>
+      <!-- input group end -->
+
+      
+       <!--  card group start -->
+       
+       <!-- card group start -->
+       <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+         <div class="col">
+           <div class="card h-100 shadow-sm">
+             <div class="card-img-wrapper">
+               <img src="Assets/Images/snack1.jpg" class="card-img-top" alt="snack1">
+             </div>
+             <div class="card-body text-center p-4 d-flex flex-column">
+               <h5 class="card-title fw-bold mb-3">Mozzarella Nuggets</h5>
+               <p class="card-text text-muted flex-grow-1">Camilan gurih berbentuk nugget dengan isian keju mozzarella yang lumer di dalam. Dibalut tepung renyah di luar.</p>
+               <div class="mt-auto pt-4">
+                 <p class="card-text mb-3"><span class="badge bg-warning bg-opacity-10 text-warning px-3 py-2 rounded-pill">Limited Edition</span></p>
+                 <button class="btn btn-outline-primary rounded-pill px-4 w-100 fw-bold add-to-cart-btn" data-item="Mozzarella Nuggets">Order Now</button>
+               </div>
+             </div>
+           </div>
+         </div>
+         <div class="col">
+           <div class="card h-100 shadow-sm">
+             <div class="card-img-wrapper">
+               <img src="Assets/Images/snack2.jpg" class="card-img-top" alt="snack2">
+             </div>
+             <div class="card-body text-center p-4 d-flex flex-column">
+               <h5 class="card-title fw-bold mb-3">Fried Sweet Potato</h5>
+               <p class="card-text text-muted flex-grow-1">Ubi jalar pilihan yang digoreng hingga keemasan, menghasilkan rasa manis alami dengan tekstur luar yang renyah.</p>
+               <div class="mt-auto pt-4">
+                 <p class="card-text mb-3"><span class="badge bg-success bg-opacity-10 text-success px-3 py-2 rounded-pill">Healthy Choice</span></p>
+                 <button class="btn btn-outline-primary rounded-pill px-4 w-100 fw-bold add-to-cart-btn" data-item="Fried Sweet Potato">Order Now</button>
+               </div>
+             </div>
+           </div>
+         </div>
+         <div class="col">
+           <div class="card h-100 shadow-sm">
+             <div class="card-img-wrapper">
+               <img src="Assets/Images/snack3.jpg" class="card-img-top" alt="snack3">
+             </div>
+             <div class="card-body text-center p-4 d-flex flex-column">
+               <h5 class="card-title fw-bold mb-3">Hot Chicken</h5>
+               <p class="card-text text-muted flex-grow-1">Ayam goreng crispy yang dibalut dengan bumbu pedas khas, memberikan sensasi rasa gurih dan spicy yang menggigit.</p>
+               <div class="mt-auto pt-4">
+                 <p class="card-text mb-3"><span class="badge bg-danger bg-opacity-10 text-danger px-3 py-2 rounded-pill">Spicy Lover</span></p>
+                 <button class="btn btn-outline-primary rounded-pill px-4 w-100 fw-bold add-to-cart-btn" data-item="Hot Chicken">Order Now</button>
+               </div>
+             </div>
+           </div>
+         </div>
+       </div>
+       <!-- card group end -->
+
+<!--  card group end -->
+<!-- tugas end -->
+     
+    <!-- script bootstrap start -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      // DOM dan Event Handling untuk form registrasi
+      document.addEventListener("DOMContentLoaded", function () {
+        // Fitur Toggle Password
+        const togglePassword = document.getElementById("togglePassword");
+        const passwordInput = document.getElementById("passwordInput");
+
+        togglePassword.addEventListener("click", function () {
+          // Mengganti tipe input
+          const type = passwordInput.getAttribute("type") === "password" ? "text" : "password";
+          passwordInput.setAttribute("type", type);
+          // Mengubah teks pada tombol
+          this.textContent = type === "password" ? "Show" : "Hide";
+        });
+
+        // Fitur Order Now untuk Top Card (Mewajibkan Registrasi)
+        const orderButtons = document.querySelectorAll(".order-btn");
+        orderButtons.forEach(button => {
+          button.addEventListener("click", function (e) {
+            e.preventDefault();
+            const itemName = this.getAttribute("data-item");
+            
+            // Tampilkan alert
+            alert(`Tertarik dengan "${itemName}"?\nSilakan lakukan registrasi terlebih dahulu sebelum melakukan pemesanan!`);
+            
+            // Scroll otomatis ke form registrasi
+            const regForm = document.getElementById("registrationForm");
+            regForm.scrollIntoView({ behavior: "smooth", block: "center" });
+            
+            // Berikan efek highlight sementara pada form
+            const formContainer = regForm.parentElement;
+            formContainer.style.transition = "transform 0.3s, box-shadow 0.3s";
+            formContainer.style.transform = "scale(1.02)";
+            formContainer.style.boxShadow = "0 15px 30px rgba(0,123,255,0.2)";
+            
+            // Kembalikan form ke tampilan semula setelah 1 detik
+            setTimeout(() => {
+              formContainer.style.transform = "none";
+              formContainer.style.boxShadow = "none";
+              
+              // Fokus ke input pertama
+              document.getElementById("usernameInput").focus();
+            }, 1000);
+          });
+        });
+
+        // Fitur Order Now untuk Card Group (Langsung masuk keranjang)
+        const addToCartButtons = document.querySelectorAll(".add-to-cart-btn");
+        addToCartButtons.forEach(button => {
+          button.addEventListener("click", function (e) {
+            e.preventDefault();
+            const itemName = this.getAttribute("data-item");
+            alert(`Pesanan untuk "${itemName}" telah berhasil ditambahkan ke keranjang Anda!`);
+          });
+        });
+
+        // Form Handling
+        const registrationForm = document.getElementById("registrationForm");
+        registrationForm.addEventListener("submit", function (event) {
+          event.preventDefault(); // Mencegah reload halaman bawaan browser
+
+          // DOM: Mengambil nilai dari setiap input
+          const username = document.getElementById("usernameInput").value;
+          const emailRaw = document.getElementById("emailInput").value;
+          const phoneRaw = document.getElementById("phoneInput").value;
+          const password = document.getElementById("passwordInput").value;
+
+          // Form Handling: Validasi input (memastikan tidak ada yang kosong)
+          if (!username || !emailRaw || !phoneRaw || !password) {
+            alert("Harap lengkapi semua data registrasi!");
+            return;
+          }
+
+          // Format data
+          const email = emailRaw + "@gmail.com";
+          const phone = "+62" + phoneRaw;
+
+          // DOM: Simulasi proses penyimpanan data (menampilkan di console)
+          console.log("Menyimpan data registrasi...");
+          console.log("Username:", username);
+          console.log("Email:", email);
+          console.log("Telepon:", phone);
+          console.log("Password:", "*".repeat(password.length));
+
+          // DOM: Menampilkan hasil registrasi di sebuah alert
+          alert(`Registrasi Berhasil!\n\nUsername: ${username}\nEmail: ${email}\nTelepon: ${phone}`);
+          
+          // Form Handling: Reset form input setelah submit
+          registrationForm.reset();
+          
+          // Mengembalikan input type password jika saat disubmit kondisinya text
+          passwordInput.setAttribute("type", "password");
+          togglePassword.textContent = "Show";
+        });
+      });
+    </script>
+    <!-- script bootstrap end -->
+  </body>
+</html>
